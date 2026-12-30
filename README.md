@@ -226,13 +226,6 @@ O Streamlit exibirá o endereço local do dashboard. O dashboard pode ser usado 
 - Os cálculos são feitos **localmente** e respeitam o filtro de categorias.
 - O projeto **não contém** campos de custo, margem ou vendedor. Perguntas que dependam desses dados não podem ser respondidas com precisão.
 
-## Autoria e contato
-
-**Camila Rodrigues Mota** · Profissional com foco em Análise de Dados, IA e Cloud ·
-
-| LinkedIn | GitHub |
-|:---:|:---:|
-| [![LinkedIn](https://img.shields.io/badge/LinkedIn-Camila%20Rodrigues-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/camila-rodrigues-mota/) | [![GitHub](https://img.shields.io/badge/GitHub-Camilarmota-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Camilarmota) |
 
 ### Contexto do projeto
 
