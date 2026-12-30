@@ -1,0 +1,6 @@
+pandas
+plotly
+streamlit
+httpx
+openrouter
+python-dotenv
